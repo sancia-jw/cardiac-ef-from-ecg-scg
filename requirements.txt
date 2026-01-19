@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+scikit-learn
+
+neurokit2
+antropy
+pyhrv
+biosppy
+openpyxl
+
+matplotlib
